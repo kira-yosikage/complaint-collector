@@ -1,0 +1,15 @@
+# Reddit API
+praw>=7.7.0
+
+# Database
+psycopg2-binary>=2.9.9
+sqlalchemy>=2.0.0
+
+# HTTP
+requests>=2.31.0
+
+# Utils
+python-dotenv>=1.0.0
+
+# CLI
+click>=8.1.0

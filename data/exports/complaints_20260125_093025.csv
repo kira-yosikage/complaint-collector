@@ -1,0 +1,9 @@
+id,source_name,title,summary,complaint_type,pain_level,solvability,business_potential,keywords,score,num_comments,url,created_utc
+5,webdev,AWS billing is impossible to understand,AWS請求が複雑で理解困難,ux_problem,5,4,5,"AWS,billing,cost,cloud",312,145,https://reddit.com/r/webdev/comments/dummy_4_98074,2026-01-08T00:30:18.938850+00:00
+10,productivity,Slack is eating our productivity,Slack通知過多で生産性低下,ux_problem,4,4,5,"Slack,notifications,productivity,communication",567,234,https://reddit.com/r/productivity/comments/dummy_9_12451,2026-01-16T00:30:18.942470+00:00
+8,Entrepreneur,Shopify keeps crashing during flash sales,Shopifyがセール時にダウン,reliability,5,3,4,"Shopify,crash,e-commerce,reliability",445,203,https://reddit.com/r/Entrepreneur/comments/dummy_7_93948,2026-01-02T00:30:18.941053+00:00
+1,productivity,Why is Notion so slow on large databases?,Notionの大規模DB表示が遅い,performance,4,4,4,"Notion,performance,database,slow",234,89,https://reddit.com/r/productivity/comments/dummy_0_32475,2026-01-16T00:30:18.928805+00:00
+3,webdev,Can't integrate Zapier with our custom API,Zapierのwebhook制限が厳しい,integration,3,5,4,"Zapier,API,webhook,integration",89,34,https://reddit.com/r/webdev/comments/dummy_2_70578,2026-01-07T00:30:18.937373+00:00
+6,SaaS,Intercom support never responds,Intercomサポート応答なし,support,4,3,3,"Intercom,support,customer service",78,41,https://reddit.com/r/SaaS/comments/dummy_5_91827,2026-01-21T00:30:18.939569+00:00
+2,SaaS,Stripe fees are killing my margins,Stripe手数料が利益を圧迫,price_issue,4,3,3,"Stripe,fees,payment,SaaS",156,67,https://reddit.com/r/SaaS/comments/dummy_1_41128,2025-12-31T00:30:18.936453+00:00
+7,smallbusiness,Hiring developers is so expensive now,開発者採用コストが高騰,price_issue,4,2,2,"hiring,developers,salary,React",201,112,https://reddit.com/r/smallbusiness/comments/dummy_6_96703,2025-12-29T00:30:18.940243+00:00

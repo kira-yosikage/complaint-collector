@@ -1,0 +1,220 @@
+{
+  "exported_at": "2026-01-25T09:30:25.941819",
+  "total_posts": 8,
+  "summary": {
+    "high_potential_count": 5,
+    "medium_potential_count": 3,
+    "low_potential_count": 0,
+    "by_type": {
+      "ux_problem": 2,
+      "price_issue": 2,
+      "reliability": 1,
+      "performance": 1,
+      "integration": 1,
+      "support": 1
+    },
+    "by_source": {
+      "webdev": 2,
+      "productivity": 2,
+      "SaaS": 2,
+      "Entrepreneur": 1,
+      "smallbusiness": 1
+    }
+  },
+  "high_potential": [
+    {
+      "id": 5,
+      "source_name": "webdev",
+      "title": "AWS billing is impossible to understand",
+      "body": "Got a $2000 bill this month when I expected $500. Spent 3 hours trying to figure out what caused it. The cost explorer is useless. How do you all manage this?",
+      "author": "test_user",
+      "score": 312,
+      "num_comments": 145,
+      "url": "https://reddit.com/r/webdev/comments/dummy_4_98074",
+      "is_complaint": true,
+      "complaint_type": "ux_problem",
+      "pain_level": 5,
+      "solvability": 4,
+      "business_potential": 5,
+      "summary": "AWS請求が複雑で理解困難",
+      "keywords": [
+        "AWS",
+        "billing",
+        "cost",
+        "cloud"
+      ],
+      "created_utc": "2026-01-08T00:30:18.938850+00:00",
+      "classified_at": "2026-01-25T00:30:18.922644+00:00"
+    },
+    {
+      "id": 10,
+      "source_name": "productivity",
+      "title": "Slack is eating our productivity",
+      "body": "Constant notifications, 50+ channels, impossible to find anything. We're spending more time on Slack than actual work. Anyone found a solution?",
+      "author": "test_user",
+      "score": 567,
+      "num_comments": 234,
+      "url": "https://reddit.com/r/productivity/comments/dummy_9_12451",
+      "is_complaint": true,
+      "complaint_type": "ux_problem",
+      "pain_level": 4,
+      "solvability": 4,
+      "business_potential": 5,
+      "summary": "Slack通知過多で生産性低下",
+      "keywords": [
+        "Slack",
+        "notifications",
+        "productivity",
+        "communication"
+      ],
+      "created_utc": "2026-01-16T00:30:18.942470+00:00",
+      "classified_at": "2026-01-25T00:30:18.922644+00:00"
+    },
+    {
+      "id": 8,
+      "source_name": "Entrepreneur",
+      "title": "Shopify keeps crashing during flash sales",
+      "body": "Every time we run a flash sale, our Shopify store goes down for 10-15 minutes. Lost $50k in sales last Black Friday. Support says it's 'expected behavior'.",
+      "author": "test_user",
+      "score": 445,
+      "num_comments": 203,
+      "url": "https://reddit.com/r/Entrepreneur/comments/dummy_7_93948",
+      "is_complaint": true,
+      "complaint_type": "reliability",
+      "pain_level": 5,
+      "solvability": 3,
+      "business_potential": 4,
+      "summary": "Shopifyがセール時にダウン",
+      "keywords": [
+        "Shopify",
+        "crash",
+        "e-commerce",
+        "reliability"
+      ],
+      "created_utc": "2026-01-02T00:30:18.941053+00:00",
+      "classified_at": "2026-01-25T00:30:18.922644+00:00"
+    },
+    {
+      "id": 1,
+      "source_name": "productivity",
+      "title": "Why is Notion so slow on large databases?",
+      "body": "I have a database with about 5000 entries and it takes forever to load. Anyone else experiencing this? It's becoming unusable for our team.",
+      "author": "test_user",
+      "score": 234,
+      "num_comments": 89,
+      "url": "https://reddit.com/r/productivity/comments/dummy_0_32475",
+      "is_complaint": true,
+      "complaint_type": "performance",
+      "pain_level": 4,
+      "solvability": 4,
+      "business_potential": 4,
+      "summary": "Notionの大規模DB表示が遅い",
+      "keywords": [
+        "Notion",
+        "performance",
+        "database",
+        "slow"
+      ],
+      "created_utc": "2026-01-16T00:30:18.928805+00:00",
+      "classified_at": "2026-01-25T00:30:18.922644+00:00"
+    },
+    {
+      "id": 3,
+      "source_name": "webdev",
+      "title": "Can't integrate Zapier with our custom API",
+      "body": "We built a custom REST API but Zapier's webhook triggers are so limited. Need to poll every 15 minutes instead of real-time. This is a dealbreaker.",
+      "author": "test_user",
+      "score": 89,
+      "num_comments": 34,
+      "url": "https://reddit.com/r/webdev/comments/dummy_2_70578",
+      "is_complaint": true,
+      "complaint_type": "integration",
+      "pain_level": 3,
+      "solvability": 5,
+      "business_potential": 4,
+      "summary": "Zapierのwebhook制限が厳しい",
+      "keywords": [
+        "Zapier",
+        "API",
+        "webhook",
+        "integration"
+      ],
+      "created_utc": "2026-01-07T00:30:18.937373+00:00",
+      "classified_at": "2026-01-25T00:30:18.922644+00:00"
+    }
+  ],
+  "medium_potential": [
+    {
+      "id": 6,
+      "source_name": "SaaS",
+      "title": "Intercom support never responds",
+      "body": "Been waiting 5 days for a response on a critical bug affecting our customers. This is unacceptable for what we're paying. Looking for alternatives.",
+      "author": "test_user",
+      "score": 78,
+      "num_comments": 41,
+      "url": "https://reddit.com/r/SaaS/comments/dummy_5_91827",
+      "is_complaint": true,
+      "complaint_type": "support",
+      "pain_level": 4,
+      "solvability": 3,
+      "business_potential": 3,
+      "summary": "Intercomサポート応答なし",
+      "keywords": [
+        "Intercom",
+        "support",
+        "customer service"
+      ],
+      "created_utc": "2026-01-21T00:30:18.939569+00:00",
+      "classified_at": "2026-01-25T00:30:18.922644+00:00"
+    },
+    {
+      "id": 2,
+      "source_name": "SaaS",
+      "title": "Stripe fees are killing my margins",
+      "body": "Running a SaaS with $29/mo pricing. Between Stripe's 2.9% + $0.30 and chargebacks, I'm losing almost 5% on every transaction. Any alternatives?",
+      "author": "test_user",
+      "score": 156,
+      "num_comments": 67,
+      "url": "https://reddit.com/r/SaaS/comments/dummy_1_41128",
+      "is_complaint": true,
+      "complaint_type": "price_issue",
+      "pain_level": 4,
+      "solvability": 3,
+      "business_potential": 3,
+      "summary": "Stripe手数料が利益を圧迫",
+      "keywords": [
+        "Stripe",
+        "fees",
+        "payment",
+        "SaaS"
+      ],
+      "created_utc": "2025-12-31T00:30:18.936453+00:00",
+      "classified_at": "2026-01-25T00:30:18.922644+00:00"
+    },
+    {
+      "id": 7,
+      "source_name": "smallbusiness",
+      "title": "Hiring developers is so expensive now",
+      "body": "Trying to hire a senior React developer. Salaries have gone up 50% in 2 years. Small businesses can't compete with FAANG.",
+      "author": "test_user",
+      "score": 201,
+      "num_comments": 112,
+      "url": "https://reddit.com/r/smallbusiness/comments/dummy_6_96703",
+      "is_complaint": true,
+      "complaint_type": "price_issue",
+      "pain_level": 4,
+      "solvability": 2,
+      "business_potential": 2,
+      "summary": "開発者採用コストが高騰",
+      "keywords": [
+        "hiring",
+        "developers",
+        "salary",
+        "React"
+      ],
+      "created_utc": "2025-12-29T00:30:18.940243+00:00",
+      "classified_at": "2026-01-25T00:30:18.922644+00:00"
+    }
+  ],
+  "low_potential": []
+}
